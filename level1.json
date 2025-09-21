@@ -1,0 +1,9 @@
+{
+  "objects": [
+    { "type": "platform", "x": 100, "y": 400, "width": 200, "height": 20 },
+    { "type": "platform", "x": 400, "y": 300, "width": 150, "height": 20 },
+    { "type": "coin", "x": 120, "y": 360 },
+    { "type": "coin", "x": 450, "y": 260 },
+    { "type": "enemy", "x": 300, "y": 380 }
+  ]
+}
